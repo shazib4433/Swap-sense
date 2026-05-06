@@ -1,0 +1,8 @@
+[
+  { "name": "Burger", "calories": 350, "protein": 15, "fiber": 2, "fat": 18, "prepTime": "fast" },
+  { "name": "Grilled Chicken Wrap", "calories": 280, "protein": 26, "fiber": 6, "fat": 9, "prepTime": "fast" },
+  { "name": "Veg Sandwich", "calories": 250, "protein": 10, "fiber": 5, "fat": 6, "prepTime": "fast" },
+  { "name": "Fruit Bowl", "calories": 180, "protein": 4, "fiber": 7, "fat": 2, "prepTime": "fast" },
+  { "name": "Oats", "calories": 220, "protein": 8, "fiber": 6, "fat": 5, "prepTime": "fast" },
+  { "name": "Paneer Bowl", "calories": 320, "protein": 22, "fiber": 5, "fat": 12, "prepTime": "medium" }
+]
